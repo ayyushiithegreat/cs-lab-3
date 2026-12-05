@@ -1,25 +1,23 @@
 # CSE103 Lab 3 - GitHub Collaboration and API Interaction
+
 ![Language](https://img.shields.io/badge/language-Python-blue)
-![Status](https://img.shields.io/badge/status-practice-brightgreen)
 
 ## Overview
-Practice Git and Markdown for CSE103 at K.R. Mangalam University.
+CSE103 exercises covering Git, Markdown and public JSON APIs.
 
-## Repository Structure
-- `main.py` prints a greeting.
-- `CHANGELOG.md` records changes.
-- `MARKDOWN_GUIDE.md` gives syntax examples.
+## Repository structure
+| Path | Purpose |
+| --- | --- |
+| src/main.py | Python greeting example |
+| tests/test_main.py | Placeholder for future tests |
+| docs/setup.md | Setup guide |
+| users.json | Sample JSONPlaceholder response |
+| MARKDOWN_GUIDE.md | Markdown syntax examples |
+| CHANGELOG.md | Version history |
 
-## How to Run
+## How to run
 ```bash
-python main.py
+python src/main.py
 ```
 
-| Skill | Evidence |
-| --- | --- |
-| Git commits | Local history |
-| Markdown | README and syntax guide |
-
-## References
-- [Pro Git](https://git-scm.com/book/en/v2)
-- [Markdown Guide](https://www.markdownguide.org/)
+See the [setup guide](docs/setup.md) and [Markdown guide](MARKDOWN_GUIDE.md).
